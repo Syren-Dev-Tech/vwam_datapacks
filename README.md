@@ -1,2 +1,3 @@
-# vwam_datapacks
-VWaM data packs for outside mod support, trades, etc
+# Villagers, Workshops, and Markets
+
+- [Iron's Spellbooks](./irons_spellbooks/README.md)
